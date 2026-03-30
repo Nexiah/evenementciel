@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_section_galerie",
+  "info": {
+    "displayName": "Galerie",
+    "icon": "picture"
+  },
+  "options": {},
+  "attributes": {
+    "titre": {
+      "type": "string"
+    },
+    "images": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": ["images"]
+    }
+  }
+}

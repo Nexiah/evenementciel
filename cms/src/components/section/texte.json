@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_section_texte",
+  "info": {
+    "displayName": "Texte",
+    "icon": "align-left"
+  },
+  "options": {},
+  "attributes": {
+    "titre": {
+      "type": "string"
+    },
+    "contenu": {
+      "type": "blocks"
+    }
+  }
+}
