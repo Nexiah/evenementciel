@@ -6,6 +6,8 @@
 export const SITE = {
   nom: 'Événement Ciel',
   url: process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000',
+  /** SITE_NOINDEX=true : demande aux moteurs de recherche de ne pas indexer le site. Lu au build. */
+  noindex: process.env.SITE_NOINDEX === 'true',
   anneesExperience: 16,
   animationsRealisees: '4 655',
   etablissementsPartenaires: '650',

@@ -13,6 +13,8 @@ export const metadata: Metadata = {
   description:
     "Depuis 16 ans, Événement Ciel propose des ateliers et animations créatives pour les EHPAD, résidences autonomie, mairies et entreprises. Demandez un atelier en ligne, réponse sous 48 h.",
   openGraph: { siteName: 'Événement Ciel', locale: 'fr_FR', type: 'website' },
+  // Hérité par toutes les pages : ne pas redéfinir « robots » dans une page.
+  robots: SITE.noindex ? { index: false } : undefined,
 };
 
 export default function RootLayout({ children }: LayoutProps<'/'>) {

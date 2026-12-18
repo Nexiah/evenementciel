@@ -69,3 +69,4 @@ Photos des ateliers, témoignages, coordonnées (`frontend/src/lib/site.ts`), te
 
 - Strapi : `DATABASE_CLIENT=postgres` + `DATABASE_URL`, hébergement Node (VPS, Railway, Render, Strapi Cloud…), en Europe de préférence (RGPD).
 - Front : `STRAPI_URL` doit pointer vers l'API ; Strapi doit être joignable **pendant le build** du front.
+- `SITE_NOINDEX=true` (front) ajoute la balise `noindex` sur toutes les pages, pour une préproduction. La variable est lue **au build** : reconstruire le front après l'avoir changée, et la retirer à la mise en ligne.
